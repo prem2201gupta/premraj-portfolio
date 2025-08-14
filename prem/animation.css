@@ -1,0 +1,245 @@
+*{
+    
+}
+.navbar{
+    border: 1px solid wheat;
+    border-radius: 23px;
+    display: flex;
+    justify-content: space-evenly;
+    width: 600px;
+    padding: 4px;
+    position: absolute;
+    left: 440px;
+    top: 80px;
+    animation: pulse 7s infinite ease-in-out, infinite linear ;
+    
+    box-shadow: 
+        0 0 10px 5px #ff00ff,
+        0 0 20px 10px #00ffff,
+        0 0 30px 15px #ff00ff;
+
+}
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 0.7; }
+    50% { transform: scale(1.1); opacity: 1; }
+    100% { transform: scale(1); opacity: 0.7; }
+}
+.home, .About, .skills, .contact{
+    color: beige
+}
+
+body{
+    background-color: rgb(3, 3, 4);
+     color: wheat;
+
+}
+
+.spline{
+    height: 800px;
+    width: 800px;
+    z-index: -111;
+    position: absolute;
+    top: 40px;
+    right: 0px;
+}
+.interactiveui{
+    z-index: 999;
+    position: absolute;
+    right: 15px;
+    background-color: rgb(3, 3, 4);
+    top: 630px;
+    height: 200px;
+    width: 200px;
+    border: 4px solid rgb(3, 3, 4);
+}
+
+.introduction{
+    position: relative;
+    top: 200px;
+    left: 1px;
+    font-size: 35px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.aboutme{
+    position: absolute;
+    top: 450px;
+    left: 20px;
+    border: 1px dashed rgb(31, 31, 46);
+    background-color:rgb(18, 18, 22) ;
+    border-radius: 33px;
+    
+}
+.webskill{
+    justify-content: center;
+    text-align: justify;
+    border: 1px dashed rgb(31, 31, 46);
+    background-color:rgb(18, 18, 22) ;
+    border-radius: 33px;
+    
+}
+.webskill:hover{
+    animation: gliding 11s infinite ease-in-out, infinite linear, ;
+    box-shadow: 
+        0 0 10px 5px #ff00ff,
+        0 0 20px 10px #00ffff,
+        0 0 30px 15px #ff00ff;
+
+}
+@keyframes gliding  {
+    0% { transform: rotate(0deg); opacity: 0.7;}
+    50% { transform:rotate(180deg); opacity: 0.9; }
+    100% { transform: scale(360deg); opacity: 1; transform: rotate(360deg); 
+    }
+    from{
+    transform: rotate(0deg); }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+.photo{
+    position: relative;
+    top: 9px;
+} 
+.abouti{
+    opacity: 0.7;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bolder;
+    font-size: 19px;
+}
+.ABOUT{
+    border-radius: 32px;
+    height: 40px;
+    display: flex;
+    font-size: 18px;
+    width: 100px;
+    justify-content: center;
+   padding: 2px;
+   align-items: center;
+    background-color: rgb(158, 49, 137);
+    
+}
+#contact-methods{
+   display: flex;
+    justify-content: space-evenly;
+    z-index: 99999;
+    width: 100%;
+    padding: 30px;
+    height: 40px;
+    background-color:rgb(18, 18, 22) ;
+    position: relative;
+    top: 1300px;
+}
+a{
+    text-decoration: none;
+color: wheat;
+}
+.ABOUTME{
+    display: flex;
+    align-items: center;
+}
+.image{
+    border-radius: 50%;
+    cursor: pointer;
+  transition: transform 0.5s ease;
+}
+.project:hover,
+.home:hover,
+.skills:hover,
+.contact:hover{
+   color: rgb(158, 49, 137);
+   font-weight: bolder;
+   text-decoration: underline;
+   cursor: pointer;
+   
+
+} 
+.info:hover{
+    color: rgb(158, 49, 137);
+   transform: scale(1.5);
+   text-decoration:solid;
+   cursor: pointer;
+   
+}
+.aboutme:hover{
+    animation: gliding 11s infinite ease-in-out, infinite linear;
+    box-shadow: 
+        0 0 10px 5px #ff00ff,
+        0 0 20px 10px #00ffff,
+        0 0 30px 15px #ff00ff;
+
+}
+@keyframes gliding  {
+    0% { transform: scale(1); opacity: 0.7; }
+    50% { transform: scale(1.1); opacity: 1; }
+    100% { transform: scale(1); opacity: 0.7; }
+}
+.tools{
+    position: absolute;
+    top: 900px;
+    bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    left: 20px;
+}
+.blur{
+    background: #8665e4;
+    height: 100px;
+    width: 700px;
+    border-radius: 50%;
+filter: blur(120px);
+}
+.blur2{
+    background: #8665e4;
+    height: 200px;
+    position: absolute;
+    top: 140px;
+    right: 0px;
+    
+    width: 200px;
+    border-radius: 50%;
+filter: blur(190px);
+}
+
+html{
+    scroll-behavior: smooth;
+}
+#project{
+    position: relative;
+    top: 1200px;
+    gap: 93px;
+    display: flex;
+    flex-direction: column;
+}
+video {
+  border: 30px solid rgb(13, 13, 17);
+  border-radius: 33px;
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+video:hover{
+    transform: rotateX(5deg) rotateY(5deg) scale(1.05);
+    box-shadow: 20px 20px 40px rgba(0, 0, 0, 0.3);
+}
+.image:hover{
+    transform: rotateX(5deg) rotateY(5deg) scale(2.5);
+    box-shadow: 20px 20px 40px rgba(0, 0, 0, 0.3);
+}
+.filtercolor{
+    background-color: #8665e4;
+    filter: blur(1px);
+    height: 2px;
+}
+.wow{
+        height: 500px;
+        width: 500px;
+        border-radius: 50%;
+          background: linear-gradient(90deg,  #00ffff, #ff00ff);
+          position: relative;
+          left: 200px;
+
+        filter: blur(250px)
+
+}
